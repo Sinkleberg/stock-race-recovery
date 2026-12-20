@@ -1,5 +1,7 @@
 # WooCommerce stock recovery under overlap
 
+![WooCommerce stock check. Forty units plus six received minus three sold leaves 43. Reversing the receipt leaves 37.](evidence/cover.png)
+
 A supplier import and a native WooCommerce order reached the same variation in a fictional store. The import added six units, then lost its acknowledgment when the worker was killed after committing. Retrying found the existing receipt. A supplier-only reversal removed those six units while the three-unit order remained intact.
 
 ![Verified stock moved from 40 to 46 to 43 to 37. An absolute overwrite incorrectly reported 46 after the sale. The native order remained processing.](evidence/stock-race-recovery.png)
