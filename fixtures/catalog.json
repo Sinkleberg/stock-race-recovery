@@ -1,0 +1,9 @@
+{
+  "store": "Alder & Finch",
+  "parent": {"sku": "KTL-0042", "name": "Arc Kettle 1.2 L", "type": "variable"},
+  "merchandise": [
+    {"sku": "KTL-0042-SAND", "parent_sku": "KTL-0042", "finish": "sand", "price_cents": 1875, "opening_stock": 40, "type": "variation"},
+    {"sku": "KTL-0042-SAGE", "parent_sku": "KTL-0042", "finish": "sage", "price_cents": 1875, "opening_stock": 17, "type": "variation"},
+    {"sku": "FTR-0007", "parent_sku": null, "finish": null, "name": "Pour-over Filter", "price_cents": 625, "opening_stock": 19, "type": "simple"}
+  ]
+}

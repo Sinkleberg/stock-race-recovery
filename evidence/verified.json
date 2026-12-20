@@ -1,0 +1,520 @@
+{
+  "status": "pass",
+  "fixture": {
+    "sku": "KTL-0042-SAND",
+    "supplier_batch": "SUP-2026-006",
+    "native_order_reference": "ORDER-0107"
+  },
+  "independent_stock_ledger": [
+    {
+      "event": "Opening inventory",
+      "movement": 40,
+      "expected": 40
+    },
+    {
+      "event": "Supplier receipt",
+      "movement": 6,
+      "expected": 46
+    },
+    {
+      "event": "Native sale",
+      "movement": -3,
+      "expected": 43
+    },
+    {
+      "event": "Supplier-only reversal",
+      "movement": -6,
+      "expected": 37
+    }
+  ],
+  "opening": {
+    "catalog": [
+      {
+        "id": 10,
+        "sku": "KTL-0042",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "variable",
+        "price_cents": 1875,
+        "finish": null,
+        "stock": null,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042",
+        "lookup_stock": null,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 11,
+        "sku": "KTL-0042-SAND",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sand",
+        "stock": 40,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAND",
+        "lookup_stock": 40,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 12,
+        "sku": "KTL-0042-SAGE",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sage",
+        "stock": 17,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAGE",
+        "lookup_stock": 17,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 13,
+        "sku": "FTR-0007",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "simple",
+        "price_cents": 625,
+        "finish": null,
+        "stock": 19,
+        "stock_status": "instock",
+        "lookup_sku": "FTR-0007",
+        "lookup_stock": 19,
+        "lookup_status": "instock"
+      }
+    ],
+    "orders": [],
+    "supplier": [],
+    "sale": [],
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3",
+      "mariadb": "10.11.19-MariaDB-ubu2204",
+      "php": "8.3.31"
+    },
+    "hpos": true
+  },
+  "overlap": {
+    "catalog": [
+      {
+        "id": 10,
+        "sku": "KTL-0042",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "variable",
+        "price_cents": 1875,
+        "finish": null,
+        "stock": null,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042",
+        "lookup_stock": null,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 11,
+        "sku": "KTL-0042-SAND",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sand",
+        "stock": 43,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAND",
+        "lookup_stock": 43,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 12,
+        "sku": "KTL-0042-SAGE",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sage",
+        "stock": 17,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAGE",
+        "lookup_stock": 17,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 13,
+        "sku": "FTR-0007",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "simple",
+        "price_cents": 625,
+        "finish": null,
+        "stock": 19,
+        "stock_status": "instock",
+        "lookup_sku": "FTR-0007",
+        "lookup_stock": 19,
+        "lookup_status": "instock"
+      }
+    ],
+    "orders": [
+      {
+        "id": 14,
+        "reference": "ORDER-0107",
+        "status": "processing",
+        "currency": "USD",
+        "total_cents": 5625,
+        "lines": [
+          {
+            "id": 1,
+            "parent_id": 10,
+            "variation_id": 11,
+            "sku": "KTL-0042-SAND",
+            "quantity": 3,
+            "reduced": 3,
+            "subtotal_cents": 5625,
+            "total_cents": 5625,
+            "tax_cents": 0
+          }
+        ]
+      }
+    ],
+    "supplier": [
+      {
+        "batch": "SUP-2026-006",
+        "sku": "KTL-0042-SAND",
+        "delta": "6",
+        "stage": "applied"
+      }
+    ],
+    "sale": [
+      {
+        "reference": "ORDER-0107",
+        "order_id": "14"
+      }
+    ],
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3",
+      "mariadb": "10.11.19-MariaDB-ubu2204",
+      "php": "8.3.31"
+    },
+    "hpos": true
+  },
+  "final": {
+    "catalog": [
+      {
+        "id": 10,
+        "sku": "KTL-0042",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "variable",
+        "price_cents": 1875,
+        "finish": null,
+        "stock": null,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042",
+        "lookup_stock": null,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 11,
+        "sku": "KTL-0042-SAND",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sand",
+        "stock": 37,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAND",
+        "lookup_stock": 37,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 12,
+        "sku": "KTL-0042-SAGE",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sage",
+        "stock": 17,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAGE",
+        "lookup_stock": 17,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 13,
+        "sku": "FTR-0007",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "simple",
+        "price_cents": 625,
+        "finish": null,
+        "stock": 19,
+        "stock_status": "instock",
+        "lookup_sku": "FTR-0007",
+        "lookup_stock": 19,
+        "lookup_status": "instock"
+      }
+    ],
+    "orders": [
+      {
+        "id": 14,
+        "reference": "ORDER-0107",
+        "status": "processing",
+        "currency": "USD",
+        "total_cents": 5625,
+        "lines": [
+          {
+            "id": 1,
+            "parent_id": 10,
+            "variation_id": 11,
+            "sku": "KTL-0042-SAND",
+            "quantity": 3,
+            "reduced": 3,
+            "subtotal_cents": 5625,
+            "total_cents": 5625,
+            "tax_cents": 0
+          }
+        ]
+      }
+    ],
+    "supplier": [
+      {
+        "batch": "SUP-2026-006",
+        "sku": "KTL-0042-SAND",
+        "delta": "6",
+        "stage": "reversed"
+      }
+    ],
+    "sale": [
+      {
+        "reference": "ORDER-0107",
+        "order_id": "14"
+      }
+    ],
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3",
+      "mariadb": "10.11.19-MariaDB-ubu2204",
+      "php": "8.3.31"
+    },
+    "hpos": true
+  },
+  "naive_probe": {
+    "catalog": [
+      {
+        "id": 10,
+        "sku": "KTL-0042",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "variable",
+        "price_cents": 1875,
+        "finish": null,
+        "stock": null,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042",
+        "lookup_stock": null,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 11,
+        "sku": "KTL-0042-SAND",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sand",
+        "stock": 46,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAND",
+        "lookup_stock": 46,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 12,
+        "sku": "KTL-0042-SAGE",
+        "parent_id": 10,
+        "parent_sku": "KTL-0042",
+        "type": "variation",
+        "price_cents": 1875,
+        "finish": "sage",
+        "stock": 17,
+        "stock_status": "instock",
+        "lookup_sku": "KTL-0042-SAGE",
+        "lookup_stock": 17,
+        "lookup_status": "instock"
+      },
+      {
+        "id": 13,
+        "sku": "FTR-0007",
+        "parent_id": null,
+        "parent_sku": null,
+        "type": "simple",
+        "price_cents": 625,
+        "finish": null,
+        "stock": 19,
+        "stock_status": "instock",
+        "lookup_sku": "FTR-0007",
+        "lookup_stock": 19,
+        "lookup_status": "instock"
+      }
+    ],
+    "orders": [
+      {
+        "id": 14,
+        "reference": "ORDER-0107",
+        "status": "processing",
+        "currency": "USD",
+        "total_cents": 5625,
+        "lines": [
+          {
+            "id": 1,
+            "parent_id": 10,
+            "variation_id": 11,
+            "sku": "KTL-0042-SAND",
+            "quantity": 3,
+            "reduced": 3,
+            "subtotal_cents": 5625,
+            "total_cents": 5625,
+            "tax_cents": 0
+          }
+        ]
+      }
+    ],
+    "supplier": [
+      {
+        "batch": "SUP-2026-006",
+        "sku": "KTL-0042-SAND",
+        "delta": "6",
+        "stage": "applied"
+      }
+    ],
+    "sale": [
+      {
+        "reference": "ORDER-0107",
+        "order_id": "14"
+      }
+    ],
+    "versions": {
+      "wordpress": "6.9.4",
+      "woocommerce": "10.4.3",
+      "mariadb": "10.11.19-MariaDB-ubu2204",
+      "php": "8.3.31"
+    },
+    "hpos": true
+  },
+  "observed_events": [
+    {
+      "step": "supplier_locked",
+      "event": "supplier_locked",
+      "meta_id": 35,
+      "stock": 40,
+      "connection": 8,
+      "variation": 11,
+      "pid": 157
+    },
+    {
+      "step": "sale_entered",
+      "event": "sale_entered",
+      "connection": 9,
+      "order_id": 14,
+      "variation": 11
+    },
+    {
+      "step": "database_wait",
+      "waiter_tx": "1472",
+      "blocker_tx": "1471",
+      "table": "`inventory_fixture`.`wp_postmeta`",
+      "index": "PRIMARY",
+      "record": "35",
+      "statement": "SELECT meta_value,post_id,meta_key FROM wp_postmeta WHERE meta_id=35 FOR UPDATE",
+      "waiter": 9,
+      "blocker": 8
+    },
+    {
+      "step": "supplier_committed",
+      "event": "supplier_committed",
+      "status": "applied",
+      "stock_at_commit": 46,
+      "pid": 157
+    },
+    {
+      "step": "supplier_interrupted",
+      "pid": 157,
+      "exit": 137
+    },
+    {
+      "step": "sale_received",
+      "status": "received",
+      "id": 14
+    },
+    {
+      "step": "supplier_replay",
+      "status": "already_applied"
+    },
+    {
+      "step": "naive_control",
+      "findings": [
+        "stock KTL-0042-SAND: expected 43, got 46"
+      ],
+      "transaction_rolled_back": true
+    },
+    {
+      "step": "supplier_reversed",
+      "status": "reversed",
+      "stock_at_commit": 37
+    },
+    {
+      "step": "reversal_replay",
+      "status": "already_reversed"
+    },
+    {
+      "step": "order_replay",
+      "status": "already_received",
+      "id": 14
+    },
+    {
+      "step": "apply_after_reverse",
+      "status": "already_reversed"
+    }
+  ],
+  "controls": {
+    "naive_absolute_write": [
+      "stock KTL-0042-SAND: expected 43, got 46"
+    ],
+    "same_total_swapped_control_skus": [
+      "stock KTL-0042-SAGE: expected 17, got 19",
+      "stock FTR-0007: expected 19, got 17",
+      "untouched merchandise"
+    ],
+    "wrong_payload_same_batch": "rejected, full snapshot unchanged",
+    "interrupted_import_restart": "existing receipt, no duplicate movement",
+    "repeat_reversal": "no second reversal",
+    "repeat_order": "same native order and single line",
+    "apply_after_reversal": "already reversed, full snapshot unchanged"
+  },
+  "isolation": {
+    "internal_docker_network": true,
+    "published_ports": 0,
+    "writable_host_mounts": 0,
+    "caps": [
+      {
+        "memory_mib": 1024,
+        "cpus": 0.75
+      },
+      {
+        "memory_mib": 1536,
+        "cpus": 1.5
+      }
+    ],
+    "peak_memory_bytes": {
+      "mariadb": 335675392,
+      "wordpress": 375701504
+    }
+  },
+  "cleanup_verified": true,
+  "run_seconds": 17.36
+}
